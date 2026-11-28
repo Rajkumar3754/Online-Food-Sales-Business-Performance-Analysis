@@ -2,7 +2,7 @@
 
 An end-to-end SQL project on food delivery data: cleaning raw records, designing a **Star Schema**, and answering key business questions with KPIs and deep-dive analysis.
 
-![SQL Server]
+![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-red)
 ![Data Modelling](https://img.shields.io/badge/Data%20Modelling-Star%20Schema-blue)
 ![Status](https://img.shields.io/badge/Status-Completed-green)
 
